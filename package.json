@@ -1,0 +1,19 @@
+{
+  "name": "rtreasury-web",
+  "version": "1.0.0",
+  "description": "Aplikasi web keuangan RT berbasis Firebase. Frontend statis memakai Firebase Authentication, Cloud Firestore, Firebase Storage, dan Firebase Hosting.",
+  "scripts": {
+    "build": "esbuild firebase-client.js --bundle --minify --format=esm --outfile=firebase-client.bundle.js"
+  },
+  "type": "commonjs",
+  "dependencies": {
+    "firebase": "^13.4.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2"
+  },
+  "allowScripts": {
+    "esbuild@0.28.2": true
+  },
+  "private": true
+}

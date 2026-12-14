@@ -22,7 +22,7 @@ Peran anggota hanya dapat dibaca pemilik akun dan tidak dapat dibuat/diubah lewa
 - Login Google harus diaktifkan sebelum pengguna dapat masuk.
 - Security Rules adalah baseline prototipe. Periksa ulang skema, retensi bukti, audit log, dan prosedur pencadangan sebelum digunakan luas.
 
-Deploy setelah bucket Storage dibuat:
+Jalankan `npm install` lalu `npm run build` untuk membangun Firebase SDK lokal. Setelah bucket Storage dibuat, deploy dengan Firebase CLI:
 
 ```sh
 firebase deploy --only firestore:rules,storage,hosting --project rtreasury-rt3rw2

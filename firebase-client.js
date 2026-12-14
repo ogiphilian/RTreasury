@@ -1,4 +1,4 @@
-import { initializeApp } from "https://www.gstatic.com/firebasejs/13.4.0/firebase-app.js";
+import { initializeApp } from "firebase/app";
 import {
   getAuth,
   GoogleAuthProvider,
@@ -8,7 +8,7 @@ import {
   signInWithEmailAndPassword,
   signInWithPopup,
   signOut
-} from "https://www.gstatic.com/firebasejs/13.4.0/firebase-auth.js";
+} from "firebase/auth";
 import {
   getFirestore,
   collection,
@@ -23,13 +23,13 @@ import {
   updateDoc,
   where,
   writeBatch
-} from "https://www.gstatic.com/firebasejs/13.4.0/firebase-firestore.js";
+} from "firebase/firestore";
 import {
   getStorage,
   getDownloadURL,
   ref,
   uploadBytes
-} from "https://www.gstatic.com/firebasejs/13.4.0/firebase-storage.js";
+} from "firebase/storage";
 import { firebaseConfig } from "./firebase-config.js";
 
 const app = initializeApp(firebaseConfig);
