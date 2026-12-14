@@ -73,6 +73,14 @@ window.rtreasuryFirebase.uploadEvidence = async (file, transactionId) => {
   return getDownloadURL(result.ref);
 };
 window.dispatchEvent(new CustomEvent("rtreasury-firebase-ready"));
+let initialAuthEventSeen = false;
+const authInitFallback = setTimeout(() => {
+  if (!initialAuthEventSeen && !auth.currentUser && typeof window.startRtreasurySession === "function") {
+    window.startRtreasurySession(null);
+  }
+}, 5000);
 onAuthStateChanged(auth, user => {
+  initialAuthEventSeen = true;
+  clearTimeout(authInitFallback);
   if (typeof window.startRtreasurySession === "function") window.startRtreasurySession(user);
 });
