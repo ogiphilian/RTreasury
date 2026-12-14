@@ -4,6 +4,9 @@
     "indexes": "firestore.indexes.json",
     "location": "asia-southeast2"
   },
+  "storage": {
+    "rules": "storage.rules"
+  },
   "hosting": {
     "public": ".",
     "ignore": [

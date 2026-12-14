@@ -10,6 +10,16 @@
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
+  <section class="auth-screen" id="auth-screen" aria-live="polite">
+    <div class="auth-card">
+      <div class="brand-icon">R<span>T</span></div>
+      <p class="kicker">RTREASURY · RT 04 / RW 08</p>
+      <h1 id="auth-title">Menghubungkan ke Firebase…</h1>
+      <p id="auth-message">Memeriksa sesi dan akses akun Anda.</p>
+      <div class="auth-actions" id="auth-actions"></div>
+      <p class="auth-note" id="auth-note"></p>
+    </div>
+  </section>
   <div class="app-shell">
     <aside class="sidebar" id="sidebar">
       <a class="brand" href="#dashboard"><span class="brand-icon">R<span>T</span></span><span><b>RTreasury</b><small>KEUANGAN WARGA</small></span></a>
@@ -25,12 +35,12 @@
       </nav>
       <div class="nav-label manage-label">PENGELOLAAN</div>
       <nav class="nav-list"><a class="nav-link" href="#audit" data-page="audit"><span>◷</span>Riwayat perubahan</a><a class="nav-link" href="#settings" data-page="settings"><span>⚙</span>Pengaturan</a></nav>
-      <div class="sidebar-bottom"><div class="privacy-note"><span>✳</span><p><b>Transparan untuk warga</b><br>Data pribadi hanya terlihat oleh pengurus.</p></div><div class="user-block"><div class="user-avatar">BS</div><div class="user-info"><b id="user-name">Budi Santoso</b><small id="user-role">Bendahara · Demo</small></div><button class="user-menu" id="role-switch" title="Ganti tampilan peran">⌄</button></div></div>
+      <div class="sidebar-bottom"><div class="privacy-note"><span>✳</span><p><b>Transparan untuk warga</b><br>Data pribadi hanya terlihat oleh pengurus.</p></div><div class="user-block"><div class="user-avatar">RT</div><div class="user-info"><b id="user-name">Pengguna RT</b><small id="user-role">Memuat peran…</small></div><button class="user-menu" id="role-switch" title="Keluar">↪</button></div></div>
     </aside>
     <main class="main-area">
-      <header class="topbar"><button class="mobile-menu" id="mobile-menu">☰</button><div class="breadcrumbs"><span>RT 04 / RW 08</span><b>/</b><strong id="breadcrumb-title">Ringkasan</strong></div><div class="topbar-right"><span class="data-mode"><i></i> Mode demo</span><button class="top-avatar" id="role-switch-top" title="Ganti tampilan peran">BS</button></div></header>
+      <header class="topbar"><button class="mobile-menu" id="mobile-menu">☰</button><div class="breadcrumbs"><span>RT 04 / RW 08</span><b>/</b><strong id="breadcrumb-title">Ringkasan</strong></div><div class="topbar-right"><span class="data-mode"><i></i> Menghubungkan Firebase</span><button class="top-avatar" id="role-switch-top" title="Keluar">RT</button></div></header>
       <div class="page-wrap" id="app"></div>
-      <footer class="app-footer"><span>RTreasury <b>·</b> Sistem keuangan RT</span><span>Data demo tersimpan di browser ini</span></footer>
+      <footer class="app-footer"><span>RTreasury <b>·</b> Sistem keuangan RT</span><span>Data tersimpan di Firebase</span></footer>
     </main>
   </div>
   <div id="modal-root"></div><div id="toast" class="toast" role="status"></div>

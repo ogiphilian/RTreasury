@@ -38,7 +38,7 @@ const db = getFirestore(app);
 const storage = getStorage(app);
 
 // Expose only client SDK handles for the existing no-build web app.
-window.kasrtFirebase = {
+window.rtreasuryFirebase = {
   app,
   auth,
   db,
@@ -66,4 +66,13 @@ window.kasrtFirebase = {
   ref,
   uploadBytes
 };
-window.dispatchEvent(new CustomEvent("kasrt-firebase-ready"));
+window.rtreasuryFirebase.uploadEvidence = async (file, transactionId) => {
+  const safeName = file.name.replace(/[^a-zA-Z0-9._-]/g, "_").slice(-100);
+  const objectRef = ref(storage, "rts/rt04-rw08/transactions/" + transactionId + "/" + Date.now() + "-" + safeName);
+  const result = await uploadBytes(objectRef, file, { contentType: file.type });
+  return getDownloadURL(result.ref);
+};
+window.dispatchEvent(new CustomEvent("rtreasury-firebase-ready"));
+onAuthStateChanged(auth, user => {
+  if (typeof window.startRtreasurySession === "function") window.startRtreasurySession(user);
+});
