@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#123b32" />
+  <title>RTreasury — Keuangan Warga</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#dashboard"><span class="brand-icon">R<span>T</span></span><span><b>RTreasury</b><small>KEUANGAN WARGA</small></span></a>
+      <div class="rt-switch"><span class="rt-badge">RT</span><span><b>RT 04 / RW 08</b><small>Kelurahan Sukamaju</small></span><span class="chevron">⌄</span></div>
+      <div class="nav-label">MENU UTAMA</div>
+      <nav class="nav-list">
+        <a class="nav-link active" href="#dashboard" data-page="dashboard"><span>▦</span>Ringkasan</a>
+        <a class="nav-link" href="#transactions" data-page="transactions"><span>⇄</span>Transaksi</a>
+        <a class="nav-link" href="#households" data-page="households"><span>⌂</span>Data warga</a>
+        <a class="nav-link" href="#contributions" data-page="contributions"><span>◉</span>Iuran bulanan</a>
+        <a class="nav-link" href="#budgets" data-page="budgets"><span>▤</span>Anggaran</a>
+        <a class="nav-link" href="#reports" data-page="reports"><span>▧</span>Laporan</a>
+      </nav>
+      <div class="nav-label manage-label">PENGELOLAAN</div>
+      <nav class="nav-list"><a class="nav-link" href="#audit" data-page="audit"><span>◷</span>Riwayat perubahan</a><a class="nav-link" href="#settings" data-page="settings"><span>⚙</span>Pengaturan</a></nav>
+      <div class="sidebar-bottom"><div class="privacy-note"><span>✳</span><p><b>Transparan untuk warga</b><br>Data pribadi hanya terlihat oleh pengurus.</p></div><div class="user-block"><div class="user-avatar">BS</div><div class="user-info"><b id="user-name">Budi Santoso</b><small id="user-role">Bendahara · Demo</small></div><button class="user-menu" id="role-switch" title="Ganti tampilan peran">⌄</button></div></div>
+    </aside>
+    <main class="main-area">
+      <header class="topbar"><button class="mobile-menu" id="mobile-menu">☰</button><div class="breadcrumbs"><span>RT 04 / RW 08</span><b>/</b><strong id="breadcrumb-title">Ringkasan</strong></div><div class="topbar-right"><span class="data-mode"><i></i> Mode demo</span><button class="top-avatar" id="role-switch-top" title="Ganti tampilan peran">BS</button></div></header>
+      <div class="page-wrap" id="app"></div>
+      <footer class="app-footer"><span>RTreasury <b>·</b> Sistem keuangan RT</span><span>Data demo tersimpan di browser ini</span></footer>
+    </main>
+  </div>
+  <div id="modal-root"></div><div id="toast" class="toast" role="status"></div>
+  <script src="app.js"></script>
+  <script type="module" src="firebase-client.js"></script>
+</body>
+</html>
