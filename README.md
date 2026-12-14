@@ -4,11 +4,12 @@ Aplikasi web keuangan RT berbasis Firebase. Frontend statis memakai Firebase Aut
 
 ## Menyiapkan akses pertama
 
-1. Aktifkan **Google** di Firebase Console → Authentication → Sign-in method.
-2. Deploy Firestore dan Storage Security Rules dari repository ini.
-3. Masuk ke RTreasury dengan akun bendahara. Aplikasi menampilkan UID akun.
-4. Di Firestore Console buat dokumen `rts/rt04-rw08/members/{UID}` dengan field `uid` (string), `role` (string: `treasurer`, `chair`, atau `resident`), `displayName` (string), dan `createdAt` (timestamp).
-5. Muat ulang aplikasi. Bendahara mengelola data; ketua dapat membaca data internal; warga hanya dapat membaca rekap publik agregat.
+1. Firebase Console → Authentication → Sign-in method: aktifkan **Google**.
+2. Firebase Console → Storage: klik **Get started** dan buat bucket di lokasi yang sesuai (disarankan `asia-southeast2`, Jakarta).
+3. Deploy Firestore dan Storage Security Rules dari repository ini.
+4. Masuk ke RTreasury dengan akun Google bendahara. Aplikasi menampilkan UID akun.
+5. Di Firestore Console buat dokumen `rts/rt04-rw08/members/{UID}` dengan field `uid` (string), `role` (string: `treasurer`, `chair`, atau `resident`), `displayName` (string), dan `createdAt` (timestamp).
+6. Muat ulang aplikasi. Bendahara mengelola data; ketua dapat membaca data internal; warga hanya dapat membaca rekap publik agregat.
 
 Peran anggota hanya dapat dibaca pemilik akun dan tidak dapat dibuat/diubah lewat aplikasi. Tambahkan anggota lain melalui Firebase Console sebagai administrator.
 
@@ -21,7 +22,7 @@ Peran anggota hanya dapat dibaca pemilik akun dan tidak dapat dibuat/diubah lewa
 - Login Google harus diaktifkan sebelum pengguna dapat masuk.
 - Security Rules adalah baseline prototipe. Periksa ulang skema, retensi bukti, audit log, dan prosedur pencadangan sebelum digunakan luas.
 
-Deploy manual:
+Deploy setelah bucket Storage dibuat:
 
 ```sh
 firebase deploy --only firestore:rules,storage,hosting --project rtreasury-rt3rw2
