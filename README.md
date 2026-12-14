@@ -16,7 +16,7 @@ Peran anggota hanya dapat dibaca pemilik akun dan tidak dapat dibuat/diubah lewa
 ## Data dan batasan MVP
 
 - Data internal tersimpan pada `rts/rt04-rw08/private/state`; rekap teragregasi berada pada `rts/rt04-rw08/public/summary`.
-- Bukti pengeluaran dapat disimpan di Storage pada path `rts/rt04-rw08/transactions/...`, maksimal 500 KB, hanya gambar atau PDF. Pemasukan mencatat nama penyetor dan periode iuran bila ada; kuitansi bernomor dapat dicetak atau disimpan sebagai PDF dari daftar transaksi.
+- Bukti pengeluaran dapat disimpan di Storage pada path `rts/rt04-rw08/transactions/...`, maksimal 500 KB, hanya gambar atau PDF. Pemasukan mencatat nama penyetor dan periode iuran bila ada; ikon kuitansi membuat berkas PDF bernomor dengan format serah-terima iuran dari daftar transaksi.
 - Firestore menyimpan satu dokumen state untuk MVP; aplikasi menghentikan sinkronisasi jika payload mendekati 750 KB. Sistem dengan data/anggota yang lebih besar perlu migrasi ke dokumen per transaksi dan rumah tangga.
 - Persetujuan transaksi oleh Ketua belum aktif. Ketua saat ini hanya dapat membaca data.
 - Login Google harus diaktifkan sebelum pengguna dapat masuk.
