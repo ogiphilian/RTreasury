@@ -7,10 +7,10 @@
   <title>RTreasury — Keuangan Warga</title>
   <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="styles.css?v=20261214-2" />
 </head>
 <body>
-  <section class="auth-screen" id="auth-screen" aria-live="polite">
+  <section class="auth-screen" id="auth-screen" role="dialog" aria-modal="true" aria-labelledby="auth-title" aria-live="polite">
     <div class="auth-card">
       <div class="brand-icon">R<span>T</span></div>
       <p class="kicker">RTREASURY · RT 04 / RW 08</p>
@@ -20,7 +20,7 @@
       <p class="auth-note" id="auth-note"></p>
     </div>
   </section>
-  <div class="app-shell">
+  <div class="app-shell" inert>
     <aside class="sidebar" id="sidebar">
       <a class="brand" href="#dashboard"><span class="brand-icon">R<span>T</span></span><span><b>RTreasury</b><small>KEUANGAN WARGA</small></span></a>
       <div class="rt-switch"><span class="rt-badge">RT</span><span><b>RT 04 / RW 08</b><small>Kelurahan Sukamaju</small></span><span class="chevron">⌄</span></div>
@@ -44,7 +44,7 @@
     </main>
   </div>
   <div id="modal-root"></div><div id="toast" class="toast" role="status"></div>
-  <script src="app.js"></script>
-  <script type="module" src="firebase-client.bundle.js"></script>
+  <script src="app.js?v=20261214-2"></script>
+  <script type="module" src="firebase-client.bundle.js?v=20261214-2"></script>
 </body>
 </html>
