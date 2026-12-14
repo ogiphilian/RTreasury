@@ -1,5 +1,14 @@
 {
   "projects": {
     "default": "rtreasury-rt3rw2"
+  },
+  "targets": {
+    "rtreasury-rt3rw2": {
+      "hosting": {
+        "web": [
+          "rtreasury-rt3rw2"
+        ]
+      }
+    }
   }
 }
