@@ -18,6 +18,7 @@
       "package-lock.json",
       "firebase-client.js"
     ],
-    "cleanUrls": true
+    "cleanUrls": true,
+    "target": "web"
   }
 }
